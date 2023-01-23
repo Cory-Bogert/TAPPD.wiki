@@ -27,5 +27,8 @@ Feature List
 ## 6. Profile (read only)
 * A logged in user can open a profile page to see all recent activity of the user, all lists created, and top 3 beers
 
+## 6. (Bonus) Profile stats page (read only)
+* A logged in user can open a profile page to see all stats of their recent check-ins(graph), Total Beers, Unique Beers, New Beers, etc.
+
 
 
